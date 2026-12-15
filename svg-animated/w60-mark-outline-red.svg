@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" role="img" aria-label="w60 描边图形标">
+  <title>w60 描边图形标</title>
+  <defs>
+    <linearGradient id="sweep" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="110" y2="42">
+      <stop offset="0" stop-color="#c9973f" stop-opacity="0"/>
+      <stop offset="0.34" stop-color="#e8c476" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#fff8e2" stop-opacity="1"/>
+      <stop offset="0.66" stop-color="#e8c476" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#c9973f" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-170 0;-170 0;380 0;380 0" keyTimes="0;0.1591;0.4545;1" dur="4.4s" begin="0s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.42 0 0.58 1;0 0 1 1"/>
+    </linearGradient>
+  </defs>
+    <path d="M70 16 H230 A54 54 0 0 1 284 70 V230 A54 54 0 0 1 230 284 H70 A54 54 0 0 1 16 230 V70 A54 54 0 0 1 70 16 Z" fill="none" stroke="#C8402A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(-6 18) scale(0.9)">
+    <path d="M54 116 C66 150 84 190 102 216 C112 186 126 146 140 112 C152 148 166 188 182 216 C196 174 214 124 240 88" fill="none" stroke="#C8402A" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <circle cx="240" cy="200" r="13" fill="#C8402A"/>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1591;0.1682;0.4455;0.4545;1" dur="4.4s" begin="0s" repeatCount="indefinite"/>
+    <g opacity="0.28">
+    <path d="M70 16 H230 A54 54 0 0 1 284 70 V230 A54 54 0 0 1 230 284 H70 A54 54 0 0 1 16 230 V70 A54 54 0 0 1 70 16 Z" fill="none" stroke="url(#sweep)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(-6 18) scale(0.9)">    <path d="M54 116 C66 150 84 190 102 216 C112 186 126 146 140 112 C152 148 166 188 182 216 C196 174 214 124 240 88" fill="none" stroke="url(#sweep)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <circle cx="240" cy="200" r="18" fill="url(#sweep)"/>
+    </g>
+    <g>
+    <path d="M70 16 H230 A54 54 0 0 1 284 70 V230 A54 54 0 0 1 230 284 H70 A54 54 0 0 1 16 230 V70 A54 54 0 0 1 70 16 Z" fill="none" stroke="url(#sweep)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(-6 18) scale(0.9)">    <path d="M54 116 C66 150 84 190 102 216 C112 186 126 146 140 112 C152 148 166 188 182 216 C196 174 214 124 240 88" fill="none" stroke="url(#sweep)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <circle cx="240" cy="200" r="13" fill="url(#sweep)"/>
+    </g>
+  </g>
+</svg>
