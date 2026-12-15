@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16 28 740 232" width="740" height="232" role="img" aria-label="w60.net">
+  <title>w60.net</title>
+  <defs>
+    <linearGradient id="sweep" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="170" y2="64">
+      <stop offset="0" stop-color="#c9973f" stop-opacity="0"/>
+      <stop offset="0.34" stop-color="#e8c476" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#fff8e2" stop-opacity="1"/>
+      <stop offset="0.66" stop-color="#e8c476" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#c9973f" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-280 0;-280 0;660 0;660 0" keyTimes="0;0.4895;0.6539;1" dur="7.6s" begin="0.9s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.42 0 0.58 1;0 0 1 1"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="28" width="740" height="232" fill="#FFFFFF"/>
+  <g>
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.9079;0.9539;1" dur="7.6s" begin="0.9s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.42 0 0.58 1;0 0 1 1"/>
+    <path d="M54 116 C66 150 84 190 102 216 C112 186 126 146 140 112 C152 148 166 188 182 216 C196 174 214 124 240 88" fill="none" stroke="#141414" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="1;1;0;0;1" keyTimes="0;0.0066;0.1316;0.9539;1" dur="7.6s" begin="0.9s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.42 0 0.58 1;0 0 1 1;0.42 0 0.58 1"/></path>
+    <path d="M326 70 C298 74 268 100 257 141 C247 178 255 208 284 218 C316 228 348 208 347 176 C346 146 318 130 292 140 C272 148 260 160 258 178" fill="none" stroke="#141414" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="1;1;0;0;1" keyTimes="0;0.1237;0.2184;0.9539;1" dur="7.6s" begin="0.9s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.42 0 0.58 1;0 0 1 1;0.42 0 0.58 1"/></path>
+    <path d="M432 102 C402 104 378 136 380 174 C382 208 400 224 424 220 C452 216 472 190 470 154 C468 120 456 100 432 102" fill="none" stroke="#141414" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="1;1;0;0;1" keyTimes="0;0.2105;0.2921;0.9539;1" dur="7.6s" begin="0.9s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.42 0 0.58 1;0 0 1 1;0.42 0 0.58 1"/></path>
+    <circle cx="502" cy="207" r="11" fill="#141414"><animate attributeName="r" values="0;0;13.4;11;11;0" keyTimes="0;0.2895;0.3156;0.3316;0.9539;1" dur="7.6s" begin="0.9s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0.42 0 0.58 1;0 0 1 1;0.42 0 0.58 1"/></circle>
+    <path d="M532 154 C530 176 529 198 530 218 C542 190 554 158 572 154 C590 151 596 178 594 218" fill="none" stroke="#141414" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="1;1;0;0;1" keyTimes="0;0.3237;0.3763;0.9539;1" dur="7.6s" begin="0.9s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.42 0 0.58 1;0 0 1 1;0.42 0 0.58 1"/></path>
+    <path d="M614 187 C628 184 644 183 655 185 C657 170 648 157 633 156 C618 155 609 168 610 188 C611 206 622 218 638 217 C651 216 661 208 665 197" fill="none" stroke="#141414" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="1;1;0;0;1" keyTimes="0;0.3684;0.4158;0.9539;1" dur="7.6s" begin="0.9s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.42 0 0.58 1;0 0 1 1;0.42 0 0.58 1"/></path>
+    <path d="M692 122 C687 154 685 188 689 212 C691 221 701 222 709 214" fill="none" stroke="#141414" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="1;1;0;0;1" keyTimes="0;0.4079;0.45;0.9539;1" dur="7.6s" begin="0.9s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.42 0 0.58 1;0 0 1 1;0.42 0 0.58 1"/></path>
+    <path d="M668 160 C684 155 702 153 718 155" fill="none" stroke="#141414" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="1;1;0;0;1" keyTimes="0;0.4421;0.4684;0.9539;1" dur="7.6s" begin="0.9s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.42 0 0.58 1;0 0 1 1;0.42 0 0.58 1"/></path>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.4895;0.4947;0.6487;0.6539;1" dur="7.6s" begin="0.9s" repeatCount="indefinite"/>
+    <g opacity="0.28">
+    <path d="M54 116 C66 150 84 190 102 216 C112 186 126 146 140 112 C152 148 166 188 182 216 C196 174 214 124 240 88" fill="none" stroke="url(#sweep)" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M326 70 C298 74 268 100 257 141 C247 178 255 208 284 218 C316 228 348 208 347 176 C346 146 318 130 292 140 C272 148 260 160 258 178" fill="none" stroke="url(#sweep)" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M432 102 C402 104 378 136 380 174 C382 208 400 224 424 220 C452 216 472 190 470 154 C468 120 456 100 432 102" fill="none" stroke="url(#sweep)" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="502" cy="207" r="16" fill="url(#sweep)"/>
+    <path d="M532 154 C530 176 529 198 530 218 C542 190 554 158 572 154 C590 151 596 178 594 218" fill="none" stroke="url(#sweep)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M614 187 C628 184 644 183 655 185 C657 170 648 157 633 156 C618 155 609 168 610 188 C611 206 622 218 638 217 C651 216 661 208 665 197" fill="none" stroke="url(#sweep)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M692 122 C687 154 685 188 689 212 C691 221 701 222 709 214" fill="none" stroke="url(#sweep)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M668 160 C684 155 702 153 718 155" fill="none" stroke="url(#sweep)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g>
+    <path d="M54 116 C66 150 84 190 102 216 C112 186 126 146 140 112 C152 148 166 188 182 216 C196 174 214 124 240 88" fill="none" stroke="url(#sweep)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M326 70 C298 74 268 100 257 141 C247 178 255 208 284 218 C316 228 348 208 347 176 C346 146 318 130 292 140 C272 148 260 160 258 178" fill="none" stroke="url(#sweep)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M432 102 C402 104 378 136 380 174 C382 208 400 224 424 220 C452 216 472 190 470 154 C468 120 456 100 432 102" fill="none" stroke="url(#sweep)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="502" cy="207" r="11" fill="url(#sweep)"/>
+    <path d="M532 154 C530 176 529 198 530 218 C542 190 554 158 572 154 C590 151 596 178 594 218" fill="none" stroke="url(#sweep)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M614 187 C628 184 644 183 655 185 C657 170 648 157 633 156 C618 155 609 168 610 188 C611 206 622 218 638 217 C651 216 661 208 665 197" fill="none" stroke="url(#sweep)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M692 122 C687 154 685 188 689 212 C691 221 701 222 709 214" fill="none" stroke="url(#sweep)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M668 160 C684 155 702 153 718 155" fill="none" stroke="url(#sweep)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
